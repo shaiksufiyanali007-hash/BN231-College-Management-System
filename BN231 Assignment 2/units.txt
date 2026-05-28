@@ -1,0 +1,4 @@
+BN305|VPN|6|Virtual private network concepts|BN231
+BN231|Software Development Skills and Tools|6|Object-oriented programming using Java|None
+BN304|Industry Based Project 2|6|Capstone project implementation|BN301
+BN223|Cyber Security Principles|6|Security fundamentals and governance|None
